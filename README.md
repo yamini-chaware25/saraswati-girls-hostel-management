@@ -1,91 +1,16 @@
-# saraswati-girls-hostel-management
-A React-based web application built using Vite, Bootstrap, and JavaScript. It provides a fast development environment with Hot Module Replacement (HMR), responsive UI support, and code quality checking using Oxlint.
-# Saraswati Girls Hostel Management System
+# React + Vite
 
-## Overview
-The Saraswati Girls Hostel Management System is a web-based project designed to provide a simple and user-friendly interface for hostel management. It aims to make hostel-related operations easier, more organized, and efficient.
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-## Features
-- User-friendly interface
-- Responsive web design
-- Organized project structure
-- Modern UI using Bootstrap
-- React-based frontend
+Currently, two official plugins are available:
 
-## Tech Stack
-- **Frontend:** React.js, JavaScript, HTML5, CSS3
-- **CSS Framework:** Bootstrap 5
-- **Icons:** Bootstrap Icons
-- **Build Tool:** Vite
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## Project Setup
+## React Compiler
 
-### Prerequisites
-Install the following before starting:
-- Node.js
-- npm
-- Visual Studio Code
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-### Steps to Run Locally
+## Expanding the Oxlint configuration
 
-1. Clone the repository:
-   ```bash
-   git clone <your-repository-url>
-   ```
-
-2. Navigate to the project directory:
-   ```bash
-   cd girls-hostel-management
-   ```
-
-3. Install the required packages:
-   ```bash
-   npm install
-   ```
-
-4. Run the development server:
-   ```bash
-   npm run dev
-   ```
-
-5. Open the localhost URL displayed in your terminal.
-
-## Available Scripts
-
-| Command | Purpose |
-|---|---|
-| `npm install` | Install dependencies |
-| `npm run dev` | Run the application |
-| `npm run build` | Create production build |
-| `npm run lint` | Check code quality |
-| `npm run preview` | Preview production build |
-
-## Folder Structure
-
-```text
-girls-hostel-management/
-│
-├── public/
-├── src/
-│   ├── assets/
-│   ├── components/
-│   ├── App.jsx
-│   ├── main.jsx
-│   └── index.css
-│
-├── index.html
-├── package.json
-├── package-lock.json
-├── vite.config.js
-└── README.md
-```
-
-## Future Enhancements
-- Student registration and management
-- Room allocation
-- Attendance management
-- Fee management
-- Hostel information dashboard
-
-## Author
-Developed as a frontend web development project.
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
